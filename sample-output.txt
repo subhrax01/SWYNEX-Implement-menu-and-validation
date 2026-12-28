@@ -1,0 +1,80 @@
+=== Inventory Billing CLI - Menu & Validation (Task 3) ===
+[LOADED] 24 records from 'practice-data.csv'.
+
+----------- MAIN MENU -----------
+1. View Inventory & Invoice Totals
+2. Update Item Quantity (Strict Validation)
+3. Save Inventory to 'inventory_saved.csv'
+4. Exit
+Select an option (1-4): 1
+
+ITEM_ID    | NAME       | QTY | PRICE(c) | STOCK |    LINE(c) | STATUS
+-------------------------------------------------------------------------------
+ITEM-0001  | Sample B   |   6 |      105 |    24 |        630 | OK
+ITEM-0002  | Sample C   |   6 |      122 |     3 |        732 | INSUFFICIENT_STOCK
+ITEM-0003  | Sample A   |   1 |      105 |    15 |        105 | OK
+ITEM-0004  | Sample B   |  11 |      147 |     9 |       1617 | INSUFFICIENT_STOCK
+ITEM-0005  | Sample B   |   2 |      128 |    25 |        256 | OK
+ITEM-0006  | Sample A   |   3 |       77 |    23 |        231 | OK
+ITEM-0007  | Sample C   |   4 |      455 |    10 |       1820 | OK
+ITEM-0008  | Sample B   |  12 |      497 |    22 |       5964 | OK
+ITEM-0009  | Sample A   |   1 |      387 |     5 |        387 | OK
+ITEM-0010  | Sample C   |   6 |      175 |    28 |       1050 | OK
+ITEM-0011  | Sample B   |  10 |      351 |     9 |       3510 | INSUFFICIENT_STOCK
+ITEM-0012  | Sample C   |   6 |      263 |     4 |       1578 | INSUFFICIENT_STOCK
+ITEM-0013  | Sample C   |   6 |       76 |    27 |        456 | OK
+ITEM-0014  | Sample A   |   9 |      220 |    16 |       1980 | OK
+ITEM-0015  | Sample B   |   8 |      416 |    29 |       3328 | OK
+ITEM-0016  | Sample A   |   1 |      265 |     0 |        265 | INSUFFICIENT_STOCK
+ITEM-0017  | Sample C   |   4 |      266 |    21 |       1064 | OK
+ITEM-0018  | Sample C   |   6 |      298 |     6 |       1788 | OK
+ITEM-0019  | Sample A   |   9 |      431 |     2 |       3879 | INSUFFICIENT_STOCK
+ITEM-0020  | Sample B   |  12 |      314 |     7 |       3768 | INSUFFICIENT_STOCK
+ITEM-0021  | Sample A   |   1 |       74 |    25 |         74 | OK
+ITEM-0022  | Sample C   |   2 |      104 |    24 |        208 | OK
+ITEM-0023  | Sample A   |   4 |      117 |    17 |        468 | OK
+ITEM-0024  | Sample C   |  12 |      296 |    23 |       3552 | OK
+-------------------------------------------------------------------------------
+Records: 24 | OK: 17 | Insufficient Stock: 7
+Grand Total (ALL rows) : 38710 cents ($387.10)
+Grand Total (OK only)  : 23361 cents ($233.61)
+
+----------- MAIN MENU -----------
+1. View Inventory & Invoice Totals
+2. Update Item Quantity (Strict Validation)
+3. Save Inventory to 'inventory_saved.csv'
+4. Exit
+Select an option (1-4): 2
+Enter ITEM_ID (e.g., ITEM-0001): ITEM-0001
+Selected ITEM-0001 (Sample B) | Current Qty: 6 | Stock: 24
+Enter new quantity (positive whole number): 55
+[WARN] Requested quantity (55) exceeds available stock (24).
+[UPDATED] ITEM-0001 quantity set to 55.
+
+----------- MAIN MENU -----------
+1. View Inventory & Invoice Totals
+2. Update Item Quantity (Strict Validation)
+3. Save Inventory to 'inventory_saved.csv'
+4. Exit
+Select an option (1-4):
+[REJECTED] Invalid menu option ''. Please enter 1, 2, 3, or 4.
+
+----------- MAIN MENU -----------
+1. View Inventory & Invoice Totals
+2. Update Item Quantity (Strict Validation)
+3. Save Inventory to 'inventory_saved.csv'
+4. Exit
+Select an option (1-4): 3
+[SAVED] 24 records persisted to 'inventory_saved.csv'.
+
+----------- MAIN MENU -----------
+1. View Inventory & Invoice Totals
+2. Update Item Quantity (Strict Validation)
+3. Save Inventory to 'inventory_saved.csv'
+4. Exit
+Select an option (1-4): 4
+Exiting Inventory Billing CLI. Goodbye!
+
+--------------------------------
+Process exited after 20.52 seconds with return value 0
+Press any key to continue . . .
